@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="header-banner">Mi Calculadora</div>
+
+    <div class="calculator-container">
+        
+        <input type="number" id="valor1" class="input-field" placeholder="Número 1">
+        <input type="number" id="valor2" class="input-field" placeholder="Número 2">
+
+        <div class="button-group">
+            <button class="btn" onclick="suma()">Sumar</button>
+            <button class="btn" onclick="resta()">Restar</button>
+            <button class="btn" onclick="multiplicacion()">Multiplicar</button>
+            <button class="btn" onclick="division()">Dividir</button>
+        </div>
+
+        <div class="result-banner">Resultado</div>
+        
+    </div>
+
+    <div id="resultado">0</div>
+
+    <script src="index.js"></script>
+</body>
+</html>

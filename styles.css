@@ -1,0 +1,96 @@
+/* Configuración general del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+/* Banner superior: "Mi Calculadora" */
+.header-banner {
+    background-color: #4caf50;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* Contenedor principal de la calculadora (recuadro con borde) */
+.calculator-container {
+    border: 1px solid #333333;
+    width: 450px;
+    padding: 20px 20px 0 20px; /* Sin padding abajo para que el botón de resultado ajuste perfecto */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+/* Estilo para las cajas de texto (inputs) */
+.input-field {
+    width: 85%;
+    background-color: #c8ebd1;
+    border: 2px solid #ff0000; /* Borde rojo característico */
+    border-radius: 4px;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555555;
+    outline: none;
+}
+
+/* Contenedor de los botones en fila */
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* Estilo de los botones individuales */
+.btn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 0;
+    flex: 1; /* Hace que todos tengan el mismo ancho distribuido */
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #43a047;
+}
+
+/* Barra verde inferior de "Resultado" */
+.result-banner {
+    background-color: #4caf50;
+    color: white;
+    width: calc(100% + 40px); /* Compensa el padding del contenedor para tocar los bordes */
+    margin-left: -20px;
+    margin-right: -20px;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Zona inferior donde se muestra el texto final del JS (el "0") */
+#resultado {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+}
